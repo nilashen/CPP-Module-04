@@ -1,8 +1,8 @@
-NAME = animal_tester
+NAME = ex00
 CC = c++
 CFLAGS = -Wall -Wextra -Werror -std=c++98
 
-SRCS = main.cpp	Animal.cpp
+SRCS = main.cpp	Animal.cpp Dog.cpp
 OBJS = $(SRCS:.cpp=.o)
 
 all: $(NAME)
