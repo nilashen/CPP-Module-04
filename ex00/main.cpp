@@ -1,5 +1,6 @@
 #include "Animal.hpp"
 #include "Dog.hpp"
+#include "Cat.hpp"
 
 int main()
 {
@@ -43,6 +44,26 @@ int main()
     std::cout << "\n[3] Destruction:" << std::endl;
     delete d;
     delete meta;
+
+    std::cout << "\n--------------------------Next Class------------------------" << std::endl;
+    std::cout << "--- Testing Cat Class ---" << std::endl;
+
+    std::cout << "\n[1] Constructing Cat e:" << std::endl;
+    const Cat* e = new Cat();
+
+    std::cout << "Type of e: " << e->getType() << std::endl;
+    std::cout << "Sound of e: ";
+    e->makeSound();
+
+    std::cout << "\n[2] Polymorphism (Animal* ptr = new Cat()):" << std::endl;
+    const Animal* k = new Cat();
+    std::cout << "Type of k: " << k->getType() << " " << std::endl;
+    std::cout << "Sound of k: ";
+    k->makeSound();
+    
+    std::cout << "\n[3] Destruction:" << std::endl;
+    delete e;
+    delete k;
 
     return 0;
 }
