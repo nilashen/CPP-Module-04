@@ -1,6 +1,7 @@
 #include "Animal.hpp"
 #include "Dog.hpp"
 #include "Cat.hpp"
+#include "WrongAnimal.hpp"
 
 int main()
 {
@@ -64,6 +65,18 @@ int main()
     std::cout << "\n[3] Destruction:" << std::endl;
     delete e;
     delete k;
+
+    std::cout << "\n--------------------------Next Class------------------------" << std::endl;
+    std::cout << "--- Testing WrongAnimal Class ---" << std::endl;
+    std::cout << "\n[1] Constructing WrongAnimal wrongMeta:" << std::endl;
+    const WrongAnimal* wrongMeta = new WrongAnimal();
+    
+    std::cout << "Type of wrongMeta: " << wrongMeta->getType() << " " << std::endl;
+    std::cout << "Sound of wrongMeta: ";
+    wrongMeta->makeSound();
+
+    std::cout << "\n[2] Destruction:" << std::endl;
+    delete wrongMeta;
 
     return 0;
 }
