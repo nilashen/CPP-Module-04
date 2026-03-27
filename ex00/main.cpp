@@ -2,6 +2,7 @@
 #include "Dog.hpp"
 #include "Cat.hpp"
 #include "WrongAnimal.hpp"
+#include "WrongCat.hpp"
 
 int main()
 {
@@ -75,8 +76,18 @@ int main()
     std::cout << "Sound of wrongMeta: ";
     wrongMeta->makeSound();
 
+    std::cout << "\n--------------------------Next Class------------------------" << std::endl;
+    std::cout << "--- Testing WrongCat Class ---" << std::endl;
+
+    std::cout << "\n[1] Polymorphism (WrongAnimal* ptr = new WrongCat()):" << std::endl;
+    const WrongAnimal* wrongCat = new WrongCat();
+    std::cout << "Type of wrongCat: " << wrongCat->getType() << " " << std::endl;
+    std::cout << "Sound of wrongCat via WrongAnimal pointer: ";
+    wrongCat->makeSound();
+
     std::cout << "\n[2] Destruction:" << std::endl;
     delete wrongMeta;
+    delete wrongCat;
 
     return 0;
 }
