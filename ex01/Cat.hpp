@@ -2,6 +2,7 @@
 #define CAT_HPP
 
 #include "Animal.hpp"
+#include "Brain.hpp"
 
 class Cat : public Animal
 {
@@ -11,7 +12,11 @@ public:
     Cat& operator=(const Cat& other);
     virtual ~Cat();
 
-    virtual void makeSound() const;
+    virtual void    makeSound() const;
+    Brain*          getBrain() const;
+
+private:
+    Brain* brain;
 };
 
 #endif
