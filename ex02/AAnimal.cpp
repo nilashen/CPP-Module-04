@@ -23,11 +23,6 @@ AAnimal::~AAnimal()
     std::cout << "AAnimal: Destructor called" << std::endl;
 }
 
-void AAnimal::makeSound() const
-{
-    std::cout << "AAnimal: *generic animal noise*" << std::endl;
-}
-
 std::string AAnimal::getType() const
 {
     return type;
