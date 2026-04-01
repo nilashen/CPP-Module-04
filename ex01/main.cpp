@@ -33,8 +33,59 @@ void testPolymorphism()
     }
 }
 
+void testDeepCopy()
+{
+    std::cout << "*** Deep copy test ***" << std::endl;
+    {
+        Dog dogA;
+        dogA.getBrain()->ideas[0] = "Chase squirrels";
+        dogA.getBrain()->ideas[1] = "Eat everything";
+
+        Dog dogB(dogA);
+
+        std::cout << "dogA brain address : " << dogA.getBrain() << std::endl;
+        std::cout << "dogB brain address : " << dogB.getBrain() << std::endl;
+        std::cout << "Addresses are different: "
+                  << (dogA.getBrain() != dogB.getBrain() ? "YES (deep copy)" : "NO (shallow copy!)")
+                  << std::endl;
+
+        std::cout << "dogA ideas[0]: " << dogA.getBrain()->ideas[0] << std::endl;
+        std::cout << "dogB ideas[0]: " << dogB.getBrain()->ideas[0] << std::endl;
+
+        dogA.getBrain()->ideas[0] = "Sleep all day";
+        std::cout << "After changing dogA ideas[0]:" << std::endl;
+        std::cout << "dogA ideas[0]: " << dogA.getBrain()->ideas[0] << std::endl;
+        std::cout << "dogB ideas[0]: " << dogB.getBrain()->ideas[0] << " (unchanged)" << std::endl;
+    }
+
+    std::cout << std::endl << "*** Assignment operator deep copy test ***" << std::endl;
+    {
+        Cat catA;
+        catA.getBrain()->ideas[0] = "World domination";
+
+        Cat catB;
+        catB = catA;
+
+        std::cout << "catA brain address : " << catA.getBrain() << std::endl;
+        std::cout << "catB brain address : " << catB.getBrain() << std::endl;
+        std::cout << "Addresses are different: "
+                  << (catA.getBrain() != catB.getBrain() ? "YES (deep copy)" : "NO (shallow copy!)")
+                  << std::endl;
+
+        std::cout << "catA ideas[0]: " << catA.getBrain()->ideas[0] << std::endl;
+        std::cout << "catB ideas[0]: " << catB.getBrain()->ideas[0] << std::endl;
+
+        catA.getBrain()->ideas[0] = "Nap in sunbeam";
+        std::cout << "After changing catA ideas[0]:" << std::endl;
+        std::cout << "catA ideas[0]: " << catA.getBrain()->ideas[0] << std::endl;
+        std::cout << "catB ideas[0]: " << catB.getBrain()->ideas[0] << " (unchanged)" << std::endl;
+    }
+}
+
 int main()
 {
     testPolymorphism();
+    std::cout << std::endl;
+    testDeepCopy();
     return 0;
 }
