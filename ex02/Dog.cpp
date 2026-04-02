@@ -6,7 +6,7 @@ Dog::Dog() : brain(new Brain())
     std::cout << "Dog: Default constructor called" << std::endl;
 }
 
-Dog::Dog(const Dog& other) : Animal(other), brain(new Brain(*other.brain))
+Dog::Dog(const Dog& other) : AAnimal(other), brain(new Brain(*other.brain))
 {
     std::cout << "Dog: Copy constructor called" << std::endl;
 }
@@ -16,7 +16,7 @@ Dog& Dog::operator=(const Dog& other)
     std::cout << "Dog: Copy assignment operator called" << std::endl;
     if (this != &other)
     {
-        Animal::operator=(other);
+        AAnimal::operator=(other);
         delete brain;
         brain = new Brain(*other.brain);
     }
