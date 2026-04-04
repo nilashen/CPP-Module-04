@@ -6,7 +6,7 @@
 /*   By: nashena <nashena@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:51:06 by nashena           #+#    #+#             */
-/*   Updated: 2026/04/04 18:51:07 by nashena          ###   ########.fr       */
+/*   Updated: 2026/04/04 19:21:56 by nashena          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,7 @@ public:
     WrongCat& operator=(const WrongCat& other);
     virtual ~WrongCat();
 
-    void makeSound() const;  // NOT virtual in base - overriding won't help via base pointer
+    void makeSound() const;
 };
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: nashena <nashena@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:51:02 by nashena           #+#    #+#             */
-/*   Updated: 2026/04/04 18:51:03 by nashena          ###   ########.fr       */
+/*   Updated: 2026/04/04 19:22:48 by nashena          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,4 +34,8 @@ WrongCat& WrongCat::operator=(const WrongCat& other)
 WrongCat::~WrongCat()
 {
     std::cout << "WrongCat: Destructor called" << std::endl;
+}
+void WrongCat::makeSound() const
+{
+    std::cout << "WrongCat: *wrong cat noise*" << std::endl;
 }
