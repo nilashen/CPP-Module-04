@@ -6,7 +6,7 @@
 /*   By: nashena <nashena@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:50:59 by nashena           #+#    #+#             */
-/*   Updated: 2026/04/04 18:51:00 by nashena          ###   ########.fr       */
+/*   Updated: 2026/04/04 19:28:52 by nashena          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ public:
     WrongAnimal();
     WrongAnimal(const WrongAnimal& other);
     WrongAnimal& operator=(const WrongAnimal& other);
-    virtual ~WrongAnimal();
+    ~WrongAnimal();
 
     void            makeSound() const;
     std::string     getType() const;

@@ -6,7 +6,7 @@
 /*   By: nashena <nashena@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:51:06 by nashena           #+#    #+#             */
-/*   Updated: 2026/04/04 19:21:56 by nashena          ###   ########.fr       */
+/*   Updated: 2026/04/04 19:28:36 by nashena          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ public:
     WrongCat();
     WrongCat(const WrongCat& other);
     WrongCat& operator=(const WrongCat& other);
-    virtual ~WrongCat();
+    ~WrongCat();
 
     void makeSound() const;
 };
