@@ -6,7 +6,7 @@
 /*   By: nashena <nashena@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:51:17 by nashena           #+#    #+#             */
-/*   Updated: 2026/04/04 18:51:18 by nashena          ###   ########.fr       */
+/*   Updated: 2026/04/04 19:36:02 by nashena          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,4 +38,14 @@ Brain& Brain::operator=(const Brain& other)
 Brain::~Brain()
 {
     std::cout << "Brain: Destructor called" << std::endl;
+}
+
+std::string& Brain::getIdea(int idx)
+{
+    return ideas[idx];
+}
+ 
+const std::string& Brain::getIdea(int idx) const
+{
+    return ideas[idx];
 }

@@ -6,7 +6,7 @@
 /*   By: nashena <nashena@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:54:02 by nashena           #+#    #+#             */
-/*   Updated: 2026/04/04 18:54:03 by nashena          ###   ########.fr       */
+/*   Updated: 2026/04/04 19:39:02 by nashena          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,8 +50,8 @@ void testDeepCopy()
     std::cout << "*** Deep copy test ***" << std::endl;
     {
         Dog dogA;
-        dogA.getBrain()->ideas[0] = "Chase squirrels";
-        dogA.getBrain()->ideas[1] = "Eat everything";
+        dogA.getBrain()->getIdea(0) = "Chase squirrels";
+        dogA.getBrain()->getIdea(1) = "Eat everything";
 
         Dog dogB(dogA);
 
@@ -61,19 +61,19 @@ void testDeepCopy()
                   << (dogA.getBrain() != dogB.getBrain() ? "YES (deep copy)" : "NO (shallow copy!)")
                   << std::endl;
 
-        std::cout << "dogA ideas[0]: " << dogA.getBrain()->ideas[0] << std::endl;
-        std::cout << "dogB ideas[0]: " << dogB.getBrain()->ideas[0] << std::endl;
+        std::cout << "dogA ideas[0]: " << dogA.getBrain()->getIdea(0) << std::endl;
+        std::cout << "dogB ideas[0]: " << dogB.getBrain()->getIdea(0) << std::endl;
 
-        dogA.getBrain()->ideas[0] = "Sleep all day";
+        dogA.getBrain()->getIdea(0) = "Sleep all day";
         std::cout << "After changing dogA ideas[0]:" << std::endl;
-        std::cout << "dogA ideas[0]: " << dogA.getBrain()->ideas[0] << std::endl;
-        std::cout << "dogB ideas[0]: " << dogB.getBrain()->ideas[0] << " (unchanged)" << std::endl;
+        std::cout << "dogA ideas[0]: " << dogA.getBrain()->getIdea(0) << std::endl;
+        std::cout << "dogB ideas[0]: " << dogB.getBrain()->getIdea(0) << " (unchanged)" << std::endl;
     }
 
     std::cout << std::endl << "*** Assignment operator deep copy test ***" << std::endl;
     {
         Cat catA;
-        catA.getBrain()->ideas[0] = "World domination";
+        catA.getBrain()->getIdea(0) = "World domination";
 
         Cat catB;
         catB = catA;
@@ -84,13 +84,13 @@ void testDeepCopy()
                   << (catA.getBrain() != catB.getBrain() ? "YES (deep copy)" : "NO (shallow copy!)")
                   << std::endl;
 
-        std::cout << "catA ideas[0]: " << catA.getBrain()->ideas[0] << std::endl;
-        std::cout << "catB ideas[0]: " << catB.getBrain()->ideas[0] << std::endl;
+        std::cout << "catA ideas[0]: " << catA.getBrain()->getIdea(0) << std::endl;
+        std::cout << "catB ideas[0]: " << catB.getBrain()->getIdea(0) << std::endl;
 
-        catA.getBrain()->ideas[0] = "Nap in sunbeam";
+        catA.getBrain()->getIdea(0) = "Nap in sunbeam";
         std::cout << "After changing catA ideas[0]:" << std::endl;
-        std::cout << "catA ideas[0]: " << catA.getBrain()->ideas[0] << std::endl;
-        std::cout << "catB ideas[0]: " << catB.getBrain()->ideas[0] << " (unchanged)" << std::endl;
+        std::cout << "catA ideas[0]: " << catA.getBrain()->getIdea(0) << std::endl;
+        std::cout << "catB ideas[0]: " << catB.getBrain()->getIdea(0) << " (unchanged)" << std::endl;
     }
 }
 
