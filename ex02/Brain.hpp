@@ -6,7 +6,7 @@
 /*   By: nashena <nashena@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:54:18 by nashena           #+#    #+#             */
-/*   Updated: 2026/04/04 18:54:19 by nashena          ###   ########.fr       */
+/*   Updated: 2026/04/04 19:49:37 by nashena          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -23,7 +23,9 @@ public:
     Brain(const Brain& other);
     Brain& operator=(const Brain& other);
     ~Brain();
-
+    std::string&       getIdea(int idx);
+    const std::string& getIdea(int idx) const;
+private:
     std::string ideas[100];
 };
 
