@@ -6,7 +6,7 @@
 /*   By: nashena <nashena@student.42heilbronn.de    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/04/04 18:51:23 by nashena           #+#    #+#             */
-/*   Updated: 2026/04/04 18:51:24 by nashena          ###   ########.fr       */
+/*   Updated: 2026/04/07 12:38:08 by nashena          ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -29,8 +29,9 @@ Cat& Cat::operator=(const Cat& other)
      if (this != &other)
     {
         Animal::operator=(other);
+        Brain* newBrain = new Brain(*other.brain);
         delete brain;
-        brain = new Brain(*other.brain);
+        brain = newBrain;
     }
     return *this;
 }
